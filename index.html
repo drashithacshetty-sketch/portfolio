@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drashitha | Data Analyst</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/6c5c1b6c5f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Drashitha</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <div class="home-content">
+        <div class="text-content">
+            <h1>Hello, I'm <span>Drashitha</span></h1>
+            <h3>Data Analyst</h3>
+            <p>
+                Turning raw data into meaningful insights using analytics,
+                visualization, and statistical modeling to drive smarter decisions.
+            </p>
+
+            <div class="buttons">
+                <button onclick="scrollToSection('contact')">Get In Touch</button>
+                <a href="#" class="resume-btn">Download Resume</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+
+        <div class="image-content">
+            <img src="profile.jpeg" alt="Drashitha Profile">
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a detail-oriented Data Analyst with strong expertise in Python,
+        SQL, and data visualization tools. I specialize in cleaning,
+        transforming, and analyzing large datasets to uncover trends,
+        optimize performance, and improve business outcomes.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">Python</div>
+        <div class="skill-card">SQL</div>
+        <div class="skill-card">Power BI</div>
+        <div class="skill-card">Tableau</div>
+        <div class="skill-card">Data Cleaning</div>
+        <div class="skill-card">Statistical Analysis</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>Data Analytics Projects</h2>
+
+    <div class="project-card">
+        <h3>Retail Sales Data Analysis</h3>
+        <p>
+            Analyzed 100K+ sales records to identify seasonal trends,
+            high-performing products, and revenue growth patterns.
+        </p>
+        <ul>
+            <li>Increased revenue forecasting accuracy by <strong>28%</strong></li>
+            <li>Reduced inventory loss through demand analysis</li>
+            <li>Built interactive Power BI dashboard</li>
+        </ul>
+    </div>
+
+    <div class="project-card">
+        <h3>Customer Churn Analysis</h3>
+        <p>
+            Performed exploratory data analysis and predictive modeling
+            to identify customers likely to churn.
+        </p>
+        <ul>
+            <li>Improved customer retention by <strong>18%</strong></li>
+            <li>Used Logistic Regression & Python</li>
+            <li>Delivered actionable insights to marketing team</li>
+        </ul>
+    </div>
+
+    <div class="project-card">
+        <h3>HR Attrition Dashboard</h3>
+        <p>
+            Developed an HR analytics dashboard to monitor employee
+            attrition trends and performance metrics.
+        </p>
+        <ul>
+            <li>Reduced reporting time by <strong>35%</strong></li>
+            <li>Integrated multi-department data using SQL</li>
+            <li>Automated monthly HR KPI reports</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Drashitha | Data Analyst Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
